@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light" class="carregando">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f6f8">
+<title>Vecchi · Visão geral</title>
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cfbnqvznkmpihojwkgek.supabase.co wss://cfbnqvznkmpihojwkgek.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
+<script src="js/tema.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="64x64" href="img/favicon-64.png">
+<link rel="apple-touch-icon" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="painel">
+<!-- ícones (traço 1.6, um só conjunto) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></symbol>
+  <symbol id="i-campaign" viewBox="0 0 24 24"><path d="M3 10v4a1 1 0 0 0 1 1h3l6 4V5L7 9H4a1 1 0 0 0-1 1Z"/><path d="M17 8.5a5 5 0 0 1 0 7"/><path d="M19.5 6a8.5 8.5 0 0 1 0 12"/></symbol>
+  <symbol id="i-sales" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/><path d="M7 15h4"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h10"/><path d="M18 7h2"/><circle cx="16" cy="7" r="2"/><path d="M4 17h4"/><path d="M12 17h8"/><circle cx="10" cy="17" r="2"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.6-4.5L4 8"/><path d="M4 3v5h5"/><path d="M4 13a8 8 0 0 0 14.6 4.5L20 16"/><path d="M20 21v-5h-5"/></symbol>
+  <symbol id="i-logout" viewBox="0 0 24 24"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 8l-4 4 4 4"/><path d="M6 12h10"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/></symbol>
+  <symbol id="i-sort" viewBox="0 0 12 12"><path d="M6 9.5V2.5M3 6.5l3 3 3-3"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.5"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+</svg>
+
+<div class="app">
+  <!-- menu lateral (desktop) -->
+  <aside class="sidebar" aria-label="Menu principal">
+    <a class="logo" href="#/painel" aria-label="Vecchi, ir para a visão geral"><span class="logo-spin"><img src="img/logo-vecchi-3d-3.webp" alt="" width="1200" height="379"><img class="back" src="img/logo-vecchi-3d-3.webp" alt="" width="1200" height="379"></span></a>
+    <label class="project-pick"><span class="pp-label">Projeto</span><span class="select"><select class="js-project" aria-label="Projeto"></select></span></label>
+    <nav class="nav">
+      <a href="#/painel" data-route="painel"><svg><use href="#i-home"/></svg>Visão geral</a>
+      <a href="#/campanhas" data-route="campanhas"><svg><use href="#i-campaign"/></svg>Campanhas</a>
+      <a href="#/configuracoes" data-route="configuracoes"><svg><use href="#i-settings"/></svg>Configurações</a>
+    </nav>
+    <div class="nav-foot">
+      <button type="button" class="theme-toggle js-theme"><svg><use href="#i-moon"/></svg><span>Tema escuro</span></button>
+      <div class="user-row" id="userRow">
+        <div class="avatar" id="avatar">R</div>
+        <div class="who"><b id="userName">Rosana</b></div>
+        <a class="icon-btn js-logout" href="login.html" aria-label="Sair"><svg><use href="#i-logout"/></svg></a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- barra do topo (celular) -->
+  <header class="topbar-m">
+    <a class="logo" href="#/painel" aria-label="Vecchi, ir para a visão geral"><span class="logo-spin"><img src="img/logo-vecchi-3d-3.webp" alt="" width="1200" height="379"><img class="back" src="img/logo-vecchi-3d-3.webp" alt="" width="1200" height="379"></span></a>
+    <label class="project-pick"><span class="sr-only">Projeto</span><span class="select"><select class="js-project" aria-label="Projeto"></select></span></label>
+    <div class="topbar-actions">
+      <button type="button" class="icon-btn js-theme" aria-label="Alternar tema"><svg><use href="#i-moon"/></svg></button>
+      <button type="button" class="icon-btn" id="mRefresh" aria-label="Atualizar dados"><svg><use href="#i-refresh"/></svg></button>
+    </div>
+  </header>
+
+  <main class="canvas" id="main">
+    <!-- bloco de filtros compartilhado (movido entre as telas) -->
+    <template id="tplFilters">
+      <div class="filters">
+        <label class="fld"><span>Período</span><span class="select"><select data-filter="preset">
+          <option value="today">Hoje</option><option value="yesterday">Ontem</option><option value="7d">Últimos 7 dias</option>
+          <option value="30d">Últimos 30 dias</option><option value="month">Mês atual</option><option value="custom">Personalizado</option>
+        </select></span></label>
+        <label class="fld"><span>Conta de anúncio</span><span class="select"><select data-filter="accountId"></select></span></label>
+        <label class="fld"><span>Produto</span><span class="select"><select data-filter="productId"></select></span></label>
+      </div>
+      <div class="custom-range">
+        <label class="fld"><span>De</span><input type="date" data-range="from"></label>
+        <label class="fld"><span>Até</span><input type="date" data-range="to"></label>
+        <button type="button" class="btn range-apply">Aplicar</button>
+      </div>
+    </template>
+
+    <!-- ============ PAINEL ============ -->
+    <section class="view" data-view="painel" hidden>
+      <div class="setup" id="setupPainel" hidden></div>
+      <div class="card summary">
+        <div class="summary-head">
+          <div><h1>Resumo</h1><p class="sub" id="finding">Carregando…</p></div>
+          <div class="sync"><span class="src-tag">Dados do Meta Ads</span><span class="sync-stamp js-sync-time">—</span><button class="btn btn-primary js-refresh"><svg><use href="#i-refresh"/></svg>Atualizar</button></div>
+        </div>
+        <div class="js-filters"></div>
+      </div>
+
+      <div class="overview">
+        <div class="card pay-card">
+          <div class="card-head"><h2>Compras por produto</h2><span class="info" tabindex="0" data-tip="Compras atribuídas pelo Meta, separadas pelo produto de cada conta ou pelo nome da campanha (Configurações)."><svg><use href="#i-info"/></svg></span></div>
+          <div class="donut"><canvas id="chPay" aria-label="Compras por produto" role="img"></canvas><div class="donut-center"><div><span>Total</span><b id="payTotal">—</b></div></div></div>
+          <ul class="pay-legend" id="payLegend"></ul>
+        </div>
+        <div class="kpi-grid" id="kpiGrid"></div>
+      </div>
+
+      <div class="card where-card">
+        <div class="where" id="where"></div>
+      </div>
+
+      <div class="grid row-a">
+        <div class="card fill">
+          <div class="card-head">
+            <h2 id="dailyTitle">Faturamento x gasto por dia</h2>
+            <div class="legend"><span><i class="line" style="background:var(--chart-1)"></i>Faturamento</span><span><i class="line" style="background:var(--chart-spend)"></i>Gasto</span></div>
+          </div>
+          <div class="chart-box tall"><canvas id="chDaily" aria-label="Faturamento e gasto por dia" role="img"></canvas></div>
+          <p class="note" id="dailyNote"></p>
+        </div>
+        <div class="card fill">
+          <div class="card-head"><h2>Campanhas que mais faturaram</h2><span class="meta">atribuído pelo Meta</span></div>
+          <ol class="rank" id="topCamp"></ol>
+        </div>
+      </div>
+
+      <div class="grid row-b">
+        <div class="card fill">
+          <div class="card-head"><h2>Faturamento por produto</h2><span class="meta">atribuído pelo Meta</span></div>
+          <ol class="rank" id="rank"></ol>
+          <div class="rank-total" id="rankTotal"></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h2>Funil</h2><span class="meta">Meta Ads</span></div>
+          <ol class="funnel" id="funnel"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CAMPANHAS ============ -->
+    <section class="view" data-view="campanhas" hidden>
+      <div class="setup" id="setupCampanhas" hidden></div>
+      <div class="card summary">
+        <div class="summary-head">
+          <div><h1>Campanhas</h1><p class="sub" id="campFinding">Carregando…</p></div>
+          <div class="sync"><span class="src-tag">Dados do Meta Ads</span><span class="sync-stamp js-sync-time">—</span><button class="btn btn-primary js-refresh"><svg><use href="#i-refresh"/></svg>Atualizar</button></div>
+        </div>
+        <div class="js-filters"></div>
+      </div>
+      <div class="card table-card">
+        <div class="tabs" role="tablist" aria-label="Nível">
+          <button role="tab" data-level="campaign" aria-selected="true">Campanhas</button>
+          <button role="tab" data-level="adset" aria-selected="false">Conjuntos</button>
+          <button role="tab" data-level="ad" aria-selected="false">Anúncios</button>
+        </div>
+        <div class="toolbar">
+          <div class="search"><svg><use href="#i-search"/></svg><input type="search" id="campSearch" placeholder="Buscar por nome" aria-label="Buscar campanhas"></div>
+          <div class="table-meta" id="campMeta"></div>
+        </div>
+        <div class="table-wrap"><table class="dtable" id="campTable"></table></div>
+        <p class="note">Dados do Meta Ads: compras e faturamento são o que o Meta atribui aos anúncios (pixel e API de Conversões da Greenn). Lucro da linha = faturamento − gasto − imposto − custo do produto.</p>
+      </div>
+    </section>
+
+    <!-- ============ CONFIGURAÇÕES ============ -->
+    <section class="view" data-view="configuracoes" hidden>
+      <div class="card summary">
+        <div class="summary-head"><div><h1>Configurações</h1><p class="sub" id="configSub">Contas, produtos, custo e imposto usados no lucro de cada projeto.</p></div></div>
+      </div>
+      <form class="settings" id="settingsForm"></form>
+    </section>
+  </main>
+
+  <!-- menu inferior (celular) -->
+  <nav class="bottom-nav" aria-label="Menu principal">
+    <a href="#/painel" data-route="painel"><svg><use href="#i-home"/></svg>Painel</a>
+    <a href="#/campanhas" data-route="campanhas"><svg><use href="#i-campaign"/></svg>Campanhas</a>
+    <a href="#/configuracoes" data-route="configuracoes"><svg><use href="#i-settings"/></svg>Ajustes</a>
+  </nav>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<div class="tip" id="tip" role="tooltip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" integrity="sha384-bs/nf9FbdNouRbMiFcrcZfLXYPKiPaGVGplVbv7dLGECccEXDW+S3zjqSKR5ZEaD" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<!-- api-supabase.js confere a sessão e só então carrega js/app.js -->
+<script type="module" src="js/api-supabase.js"></script>
+</body>
+</html>
