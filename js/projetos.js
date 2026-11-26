@@ -23,6 +23,7 @@ export const PROJETOS = [
     ],
     contas: [
       { id: 'act_1902976553677118', nome: 'CA 01 - Protocolo NatureFace', produto: 'protocolo-naturface' },
+      { id: 'act_1454380297764827', nome: 'CA 02 - Adeus Manchas', produto: 'adeus-manchas' },
       {
         id: 'act_868503006304703', nome: 'CA 03 - Blefaro Sem Cortes',
         regras: [
