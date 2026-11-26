@@ -40,8 +40,8 @@ export const PROJETOS = [
       { id: 'introducao-alimentar', nome: 'Introdução Alimentar', custo: 0 },
     ],
     contas: [
-      { id: 'act_1194772526210324', nome: 'Caldas e Caldas', produto: 'introducao-alimentar',
-        obs: 'aguardando compartilhar a conta com o BM da Dra. Rosana Vecchi' },
+      // token próprio: system user do portfólio Caldas e Caldas (secret META_ADS_TOKEN_DANIEL no meta-sync)
+      { id: 'act_1194772526210324', nome: 'Caldas e Caldas', produto: 'introducao-alimentar' },
     ],
   },
 ]

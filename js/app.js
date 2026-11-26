@@ -422,7 +422,7 @@
     const st = setup;
     if (!st) { el.hidden = true; return; }
     const items = [];
-    if (st.inactive && st.inactive.length) items.push({ t: `Conta desligada: ${esc(st.inactive.join(', '))}`, d: 'Ela volta a sincronizar quando o token do Meta tiver acesso a ela (por exemplo, compartilhando a conta com o Business Manager da Dra. Rosana Vecchi).' });
+    if (st.inactive && st.inactive.length) items.push({ t: `Conta desligada: ${esc(st.inactive.join(', '))}`, d: 'Ela volta a sincronizar quando o token do Meta do portfólio dessa conta estiver configurado e com acesso a ela.' });
     if (!st.metaSynced && !(st.inactive && st.inactive.length === st.accounts)) items.push({ t: 'Aguardando o Meta Ads', d: 'As contas estão cadastradas, mas ainda não houve sincronização. Ela roda sozinha a cada 20 minutos depois que o token do Meta for configurado.' });
     (st.accountErrors || []).slice(0, 2).forEach((x) => items.push({ t: `O Meta recusou a conta ${esc(x.name)}`, d: esc(String(x.error).slice(0, 180)) }));
     el.hidden = !items.length;
