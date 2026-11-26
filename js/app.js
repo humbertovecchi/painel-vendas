@@ -134,7 +134,7 @@
   /* ================= variação vs período anterior (texto discreto) ================= */
   // good: 'up' (subir é bom), 'down' (cair é bom), 'none' (neutro)
   function delta(cur, prev, good, kind, prevWord) {
-    const tail = prevWord ? ` vs ${prevWord}` : '';
+    const tail = prevWord ? ` x ${prevWord}` : '';
     const flat = (t) => `<div class="delta"><b>${t}</b>${tail}</div>`;
     if (cur == null || prev == null) return flat('—');
     let txt, diff;
