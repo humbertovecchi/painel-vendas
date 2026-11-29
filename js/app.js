@@ -460,8 +460,7 @@
           <table class="cost-table"><thead><tr><th>Produto</th><th>Custo por compra</th></tr></thead><tbody>
             ${pr.products.map((p) => `<tr><td>${esc(p.name)}</td><td class="price">${brl(p.cost)}</td></tr>`).join('')}
           </tbody></table>
-        </div></div>`).join('') +
-      `<div class="set-row"><div><h2>Como mudar</h2></div><div class="panel"><p class="desc" style="margin:0">Contas, produtos, regras por nome de campanha, custo e imposto ficam em <b>js/projetos.js</b>. Peça ao desenvolvedor para ajustar e publicar de novo.</p></div></div>`;
+        </div></div>`).join('');
     const form = $('#settingsForm'); form.oninput = form.onchange = null; form.onsubmit = (e) => e.preventDefault();
   }
 
